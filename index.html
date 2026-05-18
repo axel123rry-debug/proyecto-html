@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Matemáticas Para Todos</title>
+</head>
+<body>
+
+   
+    <header class="encabezado">
+        <nav class="encabezado_nav">
+            <ol class="lista">
+                <li><a href="#introduccion">Inicio</a></li>
+                <li><a href="#suma-resta">Suma y Resta</a></li>
+                <li><a href="#multiplicacion">Multiplicación</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ol>
+        </nav>
+    </header>
+
+    <br>
+
+    
+    <div class="contenedor" id="introduccion">
+        <h1>Matemáticas Para Todos</h1>
+        <p class="descripcion">Aprende matemáticas de forma fácil y sencilla</p>
+
+        <img src="matematicas-concepto-lifeder-min.jpg" alt="" width="200">
+
+        <div class="salida">
+            <h2>¿Qué son las Matemáticas?</h2>
+            <ul>
+                <li>Es una ciencia que estudia los números y las cantidades.</li>
+                <li>Están presentes en nuestra vida diaria.</li>
+                <li>Las usamos al comprar, medir o repartir cosas.</li>
+            </ul>
+        </div>
+    </div>
+
+    <br>
+
+    
+    <div class="contenedor" id="suma-resta">
+        <h1>Suma y Resta</h1>
+        <p class="descripcion">Operaciones básicas de las matemáticas</p>
+
+        <div class="salida">
+            <h2>La Suma (+)</h2>
+            <ul>
+                <li>Consiste en juntar dos o más cantidades.</li>
+                <li>Los números que se suman se llaman <strong>sumandos</strong>.</li>
+                <li>El resultado se llama <strong>suma</strong>.</li>
+                <li>Ejemplo: 5 + 3 = 8</li>
+            </ul>
+
+            <h2>La Resta (−)</h2>
+            <ul>
+                <li>Consiste en quitar una cantidad de otra.</li>
+                <li>El número del que se resta se llama <strong>minuendo</strong>.</li>
+                <li>El número que se resta se llama <strong>sustraendo</strong>.</li>
+                <li>Ejemplo: 9 − 4 = 5</li>
+            </ul>
+        </div>
+
+        <button id="boton-dato">¿Sabías que...?</button>
+
+        <div class="salida" id="dato-curioso">
+            <h2>Dato curioso</h2>
+            <ul>
+                <li>¡La suma es la operación más antigua de la historia!</li>
+                <li>Los humanos contaban objetos hace más de 30,000 años usando huesos con marcas.</li>
+            </ul>
+        </div>
+    </div>
+
+    <br>
+
+    
+    <div class="contenedor" id="multiplicacion">
+        <h1>Multiplicación</h1>
+        <p class="descripcion">Una forma rápida de sumar el mismo número varias veces</p>
+
+        <div class="salida">
+            <h2>¿Cómo funciona?</h2>
+            <ul>
+                <li>En lugar de escribir 4 + 4 + 4, escribimos 4 × 3 = 12.</li>
+                <li>El primer número se llama <strong>multiplicando</strong>.</li>
+                <li>El segundo número se llama <strong>multiplicador</strong>.</li>
+                <li>El resultado se llama <strong>producto</strong>.</li>
+                <li>El orden no cambia el resultado: 3 × 5 = 5 × 3 = 15</li>
+            </ul>
+
+            <h2>Tabla del 5</h2>
+            <ul>
+                <li>5 × 1 = 5</li>
+                <li>5 × 2 = 10</li>
+                <li>5 × 3 = 15</li>
+                <li>5 × 4 = 20</li>
+                <li>5 × 5 = 25</li>
+            </ul>
+        </div>
+
+        <button id="boton-color">Cambiar color</button>
+    </div>
+
+    <br>
+
+    
+    <div class="contenedor" id="ejemplos">
+        <h1>Ejemplo Resuelto</h1>
+        <p class="descripcion">María tiene 12 manzanas y le regala 4 a su amigo. ¿Cuántas le quedan?</p>
+
+        <div class="salida">
+            <h2>Solución paso a paso</h2>
+            <ul>
+                <li>Identificamos la operación: es una <strong>resta</strong>.</li>
+                <li>Escribimos: 12 − 4</li>
+                <li>Contamos hacia atrás desde 12: 11, 10, 9, 8</li>
+                <li>Resultado: 12 − 4 = <strong>8</strong></li>
+                <li>María se queda con <strong>8 manzanas</strong> </li>
+            </ul>
+        </div>
+    </div>
+
+    <br>
+
+    
+    <div class="contenedor" id="contacto">
+        <h1>¿Tienes alguna pregunta?</h1>
+        <p class="descripcion">Completa el formulario y con gusto te ayudamos</p>
+
+        <div class="formulario">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" placeholder="Tu nombre">
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" placeholder="ejemplo@correo.com">
+
+            <label for="mensaje">Pregunta o mensaje:</label>
+            <input type="text" id="mensaje" placeholder="Escribe tu pregunta aquí">
+
+            <button id="boton">Enviar mensaje</button>
+        </div>
+
+        <div class="salida" id="salida-formulario">
+            <h2>Datos ingresados</h2>
+            <ul id="lista-resultado">
+            </ul>
+        </div>
+    </div>
+
+    <br>
+
+    <script src="script.js"></script>
+</body>
+</html>
